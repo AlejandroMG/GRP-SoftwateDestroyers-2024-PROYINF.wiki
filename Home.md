@@ -1,1 +1,7 @@
-Welcome to the GRP-SoftwateDestroyers-2024-PROYINF wiki!
+Links a entradas:  
+Objetivos:  
+Criterios de éxito:  
+Actores relevantes:  
+Diagrama de contexto:  
+Modelo de dominio:  
+
