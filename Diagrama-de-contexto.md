@@ -9,5 +9,5 @@ Supuestos después de conversar con el cliente:
 * Se considerará el análisis de 1 archivo DICOM a la vez.
 * Como los usuarios finales solo se encargan de el análisis en base a los datos de estos archivos, no se incluye conceptos como las maquinas de imagenología.
 
-*Explicación:
+* Explicación:
 Para el sistema a implementar, capaz de mostrar información de la cabecera DICOM y sistema de búsqueda. Definimos 2 actores, los cuales son los usuarios finales del sistema, es decir ellos cargan el programa con un archivo DICOM y fija los criterios de visualización para el uso del programa, el cual se encarga de mostrar la información que es solicitada por los radiólogos y los cardiólogos, en base a los criterios planteados en el buscador.
