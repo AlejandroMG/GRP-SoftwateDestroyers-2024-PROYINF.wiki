@@ -1,2 +1,3 @@
 Se hallarán los siguientes actores:  
-Médico capacitado.  Justificación: Es el encargado de cargar el archivo al software e interpretar los datos obtenidos.
+Radiologo : Es un usuario final del programa, el cual se encarga de realizar el analisis mas general de los archivos DICOM con el programa. Es quien carga el archivo y quien busca los datos que necesita.
+Cardiólogo: Es un usuario final del programa, realiza un análisis mas enfocado en el corazón y los vasos sanguíneo mediante el programa y los archivos DICOM. Es quien carga el archivo y quien busca los datos que necesita.
