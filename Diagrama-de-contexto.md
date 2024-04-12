@@ -1,6 +1,6 @@
 Diagrama de contexto:
 
-![diagrama de contexto](https://cdn.discordapp.com/attachments/1226258597084921882/1228004401323573280/image.png?ex=662a7738&is=66180238&hm=827cd4148ea7a9b325afe0c891a439e60cdb7c7d24244a9bd9a708a3b072e746&)
+![diagrama de contexto](https://media.discordapp.net/attachments/1226258597084921882/1228181946912473209/image.png?ex=662b1c92&is=6618a792&hm=c742b1e948383918a7d7fce2c01efbe3340fb19f216198270ea167a7cb9a9540&=&format=webp&quality=lossless&width=1632&height=680&)
 
 Supuestos después de conversar con el cliente:
 
