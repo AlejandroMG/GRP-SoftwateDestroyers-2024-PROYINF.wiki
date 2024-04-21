@@ -6,3 +6,5 @@ Links a entradas:
 * [Diagrama de contexto](Diagrama-de-contexto):  
 * [Modelo de dominio](Modelo-de-dominio):  
 
+  
+![alt text](https://github.com/AlejandroMG/GRP-SoftwateDestroyers-2024-PROYINF/blob/main/Prototipo.png)
