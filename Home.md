@@ -7,4 +7,4 @@ Links a entradas:
 * [Modelo de dominio](Modelo-de-dominio):  
 
   
-![alt text](https://github.com/AlejandroMG/GRP-SoftwateDestroyers-2024-PROYINF/blob/main/Prototipo.png)
+[Prototipo](https://github.com/AlejandroMG/GRP-SoftwateDestroyers-2024-PROYINF/blob/main/Prototipo.png)
