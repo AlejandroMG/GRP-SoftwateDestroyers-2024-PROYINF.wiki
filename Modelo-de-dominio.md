@@ -1,6 +1,6 @@
 Modelo de dominio:
 
-![](https://media.discordapp.net/attachments/1226258597084921882/1232156334175027251/image.png?ex=6633a342&is=663251c2&hm=f2d572b8c86dd5166ae4606167dfa01ff5b93b525968e8121c2e57061432fea0&=&format=webp&quality=lossless&width=1100&height=586)
+![](https://github.com/AlejandroMG/GRP-SoftwateDestroyers-2024-PROYINF/blob/main/image(1).png)
 
 Supuestos después de conversar con el cliente:
 
