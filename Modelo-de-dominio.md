@@ -1,8 +1,6 @@
 Modelo de dominio:
 
-
-
-![](https://cdn.discordapp.com/attachments/1226258597084921882/1232156334175027251/image.png?ex=66286e82&is=66271d02&hm=4e46f19ca6679e545e9145946a2a881a80bfef97f891140bbc02835ab34216a5&=&format=webp&quality=lossless&width=1896&height=1118)
+![](https://media.discordapp.net/attachments/1226258597084921882/1232156334175027251/image.png?ex=6633a342&is=663251c2&hm=f2d572b8c86dd5166ae4606167dfa01ff5b93b525968e8121c2e57061432fea0&=&format=webp&quality=lossless&width=1100&height=586)
 
 Supuestos después de conversar con el cliente:
 
