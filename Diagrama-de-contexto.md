@@ -1,6 +1,6 @@
 Diagrama de contexto:
 
-![](https://media.discordapp.net/attachments/1226258597084921882/1228181946912473209/image.png?ex=6633ae52&is=66325cd2&hm=11cb59bbc88651ec22abe20cc2c56dbfb7845d199860e5b875d426c1abc31784&=&format=webp&quality=lossless&width=1632&height=680)
+![](https://github.com/AlejandroMG/GRP-SoftwateDestroyers-2024-PROYINF/blob/main/image.png)
 
 Supuestos después de conversar con el cliente:
 
