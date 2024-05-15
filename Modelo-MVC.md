@@ -1,0 +1,3 @@
+![](https://media.discordapp.net/attachments/1226258597084921882/1240131563308716153/image.png?ex=66457205&is=66442085&hm=da42cbcbafb88e5785ec7d7b9a71a7cf573d3b0b263075d75aedea477fe6b029&=&format=webp&quality=lossless&width=1614&height=1118)
+
+Este modelo MVC básico fue creado pensando en la historia de usuario HU-300. En esta situación pensamos en el proceso que ocurriría cuando el radiólogo quisiera realizar una búsqueda con filtro. La vista en este caso sería la interfaz que estaremos diseñando, mientras que el modelo sería el archivo DICOM. Como los archivos son subidos directamente por el radiólogo, sentimos que era más apropiado indicar a los archivos como el modelo sobre una posible base de datos.
