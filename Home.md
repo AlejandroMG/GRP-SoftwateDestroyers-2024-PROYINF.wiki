@@ -5,7 +5,7 @@ Links a entradas:
 * [Actores Relevantes](Actores-relevantes):  
 * [Diagrama de Contexto](Diagrama-de-contexto):  
 * [Modelo de Dominio](Modelo-de-dominio):
-* [Diagrama de Secuencia](Diagrama-de-Secuencia):
+* [Diagramas de secuencia](Diagramas-de-secuencia):
 * [Modelo MVC](Modelo-MVC):
 
   
