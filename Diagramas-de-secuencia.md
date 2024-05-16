@@ -1,4 +1,4 @@
-Hito-3
+
 Diagramas de secuencia:
 
 <HU-100: Acceso de Imágenes DICOM por paciente>
