@@ -6,7 +6,9 @@ Links a entradas:
 * [Diagrama de Contexto](Diagrama-de-contexto):  
 * [Modelo de Dominio](Modelo-de-dominio):
 * [Diagramas de secuencia](Diagramas-de-secuencia):
-* [Modelo MVC](Modelo-MVC):
+* [Modelo MVC](Modelo-MVC):  
+
+* [Servicios](Servicios):
 
   
 [Prototipo](https://github.com/AlejandroMG/GRP-SoftwateDestroyers-2024-PROYINF/blob/main/Prototipo.png)
