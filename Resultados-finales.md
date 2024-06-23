@@ -1,7 +1,3 @@
-# Video del Prototipo Final
-
-[Demostración del Prototipo Final]()
-
 ## Aspectos Trabajados
 
 * HU-100: Se cumple con el criterio de aceptación que solicitaba poder tener los archivos agrupados por fecha y región de escaneo.
