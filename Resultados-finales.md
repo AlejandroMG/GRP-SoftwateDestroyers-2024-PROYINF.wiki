@@ -1,6 +1,6 @@
 ## Aspectos Trabajados
 
-* **HU-100:** Se cumple con el criterio de aceptación que solicitaba poder tener los archivos agrupados por fecha y región de escaneo. Sin embargo, no se pudieron cumplir algunos criterios relacionados con nuestra implementación de la búsqueda debido al tipo de dato con el que funcionan las etiquetas de los archivos. Esto presentó varias dificultades al aplicar un filtro con una barra de búsqueda.
+* **HU-100:** Se cumple con el criterio de aceptación que solicitaba poder tener los archivos agrupados por fecha y región de escaneo. Sin embargo, no se pudieron cumplir algunos criterios relacionados con nuestra implementación de la búsqueda debido al tipo de chequeo de información que nosotros implementamos. Esto presentó varias dificultades al aplicar un filtro con la barra de búsqueda.
 
 * **HU-200 (Selección de Cabecera):** Se logró cumplir con los dos primeros criterios de aceptación. El programa permite subir varios archivos y seleccionar uno de ellos con su respectiva información y etiquetas. Similar a lo mencionado en la HU-100, se presentaron dificultades al intentar buscar ciertos tags de un archivo debido al tipo de chequeo que implementamos. Necesita más información específica para lograr una búsqueda exitosa.
 
