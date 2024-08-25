@@ -1,6 +1,6 @@
 Diagrama de contexto:
 
-![](https://github.com/AlejandroMG/GRP-SoftwateDestroyers-2024-PROYINF/blob/main/image.png)
+![](https://github.com/AlejandroMG/GRP-SoftwateDestroyers-2024-PROYINF/blob/main/analisis/image.png)
 
 Supuestos después de conversar con el cliente:
 
