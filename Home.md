@@ -11,4 +11,4 @@ Links a entradas:
 * [Resultados Finales](Resultados-finales):
 
   
-[Prototipo](https://github.com/AlejandroMG/GRP-SoftwateDestroyers-2024-PROYINF/blob/main/Prototipo.png)
+[Prototipo](https://github.com/AlejandroMG/GRP-SoftwateDestroyers-2024-PROYINF/blob/main/analisis/Prototipo.png)
