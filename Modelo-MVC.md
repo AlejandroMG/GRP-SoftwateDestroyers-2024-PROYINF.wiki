@@ -1,4 +1,4 @@
-![](https://github.com/AlejandroMG/GRP-SoftwateDestroyers-2024-PROYINF/blob/main/modelomvcimage.png)
+![](https://github.com/AlejandroMG/GRP-SoftwateDestroyers-2024-PROYINF/blob/main/analisis/modelomvcimage.png)
 
 Este modelo MVC básico fue creado pensando en la historia de usuario HU-300. En esta situación pensamos en el proceso que ocurriría cuando el radiólogo quisiera realizar una búsqueda con filtro. La vista en este caso sería la interfaz que estaremos diseñando, mientras que el modelo sería el archivo DICOM. Como los archivos son subidos directamente por el radiólogo, sentimos que era más apropiado indicar a los archivos como el modelo sobre una posible base de datos.
 
