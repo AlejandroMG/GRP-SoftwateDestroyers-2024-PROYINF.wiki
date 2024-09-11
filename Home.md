@@ -1,5 +1,5 @@
 Links a entradas:
-
+# Análisis y diseño de Software.  
 * [Objetivos](Objetivos):  
 * [Criterios de Éxito](Criterios-de-éxito):  
 * [Actores Relevantes](Actores-relevantes):  
@@ -12,6 +12,7 @@ Links a entradas:
 [Prototipo](https://github.com/AlejandroMG/GRP-SoftwateDestroyers-2024-PROYINF/blob/main/analisis/Prototipo.pdf)  
 
 -----------------------------------------------------------------------------------
+# Ingeniería de Software.  
 * [Estado del proyecto](estado-proyecto):
 * [Alphas Prioritarios](alphas-prioritarios):
 * [Riesgos Identificados](riesgos-identificados):
