@@ -12,3 +12,7 @@ Probabilidad de ocurrencia: Baja
 Medidas de mitigación: Implementar medidas de seguridad eficientes, realizar revisiones de seguridad regulares y pruebas de vulnerabilidad.  
 
 * **Riesgo 3**: Compatibilidad con navegadores y dispositivos
+Objetivo afectado: Experiencia del usuario y funcionalidad del programa en distintos entornos.  
+Impacto: Alto  
+Probabilidad de ocurrencia: Media  
+Medidas de mitigación: Realizar pruebas de compatibilidad en los navegadores y dispositivos más utilizados, utilizar estándares web, y hacer uso de diseño responsivo.
