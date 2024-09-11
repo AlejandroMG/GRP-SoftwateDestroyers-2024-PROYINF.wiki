@@ -8,7 +8,10 @@ Links a entradas:
 * [Diagramas de secuencia](Diagramas-de-secuencia):
 * [Modelo MVC](Modelo-MVC):  
 * [Servicios](Servicios):
-* [Resultados Finales](Resultados-finales):
+* [Resultados Finales](Resultados-finales):  
+[Prototipo](https://github.com/AlejandroMG/GRP-SoftwateDestroyers-2024-PROYINF/blob/main/analisis/Prototipo.pdf)  
 
-  
-[Prototipo](https://github.com/AlejandroMG/GRP-SoftwateDestroyers-2024-PROYINF/blob/main/analisis/Prototipo.pdf)
+-----------------------------------------------------------------------------------
+* [Estado del proyecto](estado-proyecto):
+* [Alphas Prioritarios](alphas-prioritarios):
+* [Riesgos Identificados](riesgos-identificados):
