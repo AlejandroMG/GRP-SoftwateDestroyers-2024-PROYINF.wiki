@@ -5,7 +5,7 @@ Evaluaremos el estado de nuestro proyecto a partir de los Alphas básicos:
 ![En acuerdo](images/stakeholders.png)
 Consideramos que nos encontramos en el estado "Involucrados debido a que ya hemos identificado correctamente a los usuarios y junto al cliente hemos acordado la funcionalidad del proyecto, pero de igual forma aún falta comunicar los ultimos cambios realizados.  
 ## Oportunidad:  
-![ingre](images/oportunidad.png)  
+![ingre](https://github.com/AlejandroMG/GRP-SoftwateDestroyers-2024-PROYINF/blob/main/images/Oportunidades.png)  
 
  Identificamos las distintas necesidades que nos presento el cliente respecto del analisis de las distintas imagenes medicas, asi como las distintas partes interesadas los cuales son los medicos especialistas encargados de trabajar con estas imagenes, es a partir de aqui que fijamos la solucion capaz de satisfacer la necesidad identificada, estableciendo distintos criterios de exito para lograr una buena solucion y el impacto que teiene en las distintas partes interesas, sin embargo, apesar de tener ya una solucion esbozada aun falta manejar los riesgos asociados con la la solucion propuesta.    
 ## Sistema de Software:  
