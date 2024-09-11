@@ -11,4 +11,4 @@ Impacto: Muy alto
 Probabilidad de ocurrencia: Baja  
 Medidas de mitigación: Implementar medidas de seguridad eficientes, realizar revisiones de seguridad regulares y pruebas de vulnerabilidad.  
 
-* **Riesgo 3**:
+* **Riesgo 3**: Compatibilidad con navegadores y dispositivos
