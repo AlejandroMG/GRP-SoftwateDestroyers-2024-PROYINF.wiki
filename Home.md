@@ -18,5 +18,6 @@ Links a entradas:
 * [Alphas Prioritarios](alphas-prioritarios):
 * [Riesgos Identificados](riesgos-identificados):
 * [Nuevos Objetivos](objetivos-is):
+* [Criterios de Éxito](criterios-de-exito-is):
 * [Story Point HU](story-point-hu):
 
