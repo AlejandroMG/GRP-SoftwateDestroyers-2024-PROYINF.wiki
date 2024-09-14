@@ -13,6 +13,7 @@ Links a entradas:
 
 -----------------------------------------------------------------------------------
 # Ingeniería de Software.  
+* [Objetivos](Objetivos_2)
 * [Estado del proyecto](estado-proyecto):
 * [Alphas Prioritarios](alphas-prioritarios):
 * [Riesgos Identificados](riesgos-identificados):
