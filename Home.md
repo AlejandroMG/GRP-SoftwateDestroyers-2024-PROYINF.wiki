@@ -16,4 +16,4 @@ Links a entradas:
 * [Estado del proyecto](estado-proyecto):
 * [Alphas Prioritarios](alphas-prioritarios):
 * [Riesgos Identificados](riesgos-identificados):
-* [Story Point HU](Story Point HU):
+* [Story Point HU](story-point):
