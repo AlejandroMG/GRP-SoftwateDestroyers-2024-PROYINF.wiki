@@ -1,1 +1,5 @@
 # Proceso descrito por el cliente.  
+
+![](https://github.com/AlejandroMG/GRP-SoftwateDestroyers-2024-PROYINF/blob/main/images/diagrama.jpg)  
+
+Una persona acude a un recinto de salud, donde es atendida por los técnicos médicos, quienes se encargan de realizar todas las radiografías, generando los distintos archivos DICOM que son el objetivo de estudio de los radiólogos y cardiólogos. Cuando los médicos especialistas tienen en su poder los archivos DICOM, pueden utilizar el software que estamos desarrollando para acceder a la visualización de estos archivos, filtrar las diferentes cabeceras para agilizar los análisis, y aplicar filtros y manipulaciones que les permitan realizar los diagnósticos con mayor eficiencia. De esta manera, el software se convierte en una herramienta clave para la manipulación de la información recopilada por los técnicos en radiología, siendo fundamental para hacer el proceso mucho más rápido y eficiente.  
