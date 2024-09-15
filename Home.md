@@ -20,5 +20,6 @@ Links a entradas:
 * [Criterios de Éxito](criterios-de-exito-is):
 * [Story Point HU](story-point-hu):
 * [Justificacion Artefactos Modificados](justificacion-artefactos-modificados):
+* [Proceso descrito por el cliente](proceso-descrito-por-el-cliente):
 
 
