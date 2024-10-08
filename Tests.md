@@ -1,0 +1,1 @@
+![](https://github.com/AlejandroMG/GRP-SoftwateDestroyers-2024-PROYINF/blob/main/dicomviewerdjango/proyecto/tests/TablaTests.png)
