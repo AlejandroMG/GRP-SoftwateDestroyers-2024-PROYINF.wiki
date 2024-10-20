@@ -25,3 +25,44 @@ El diseño permite almacenar correctamente los archivos, pero para poder asegura
 Impacto en atributos de calidad: Los radiólogos dependen de la calidad visual de las imágenes DICOM para hacer diagnósticos precisos, lo que significa que la precisión en la visualización y la correcta aplicación de los filtros es crítica.  
   
 Decisiones de arquitectura: La selección de bibliotecas para procesar las imágenes (como Pydicom o PIL en Python) debe ser cuidadosa, asegurando que las operaciones como filtros, zoom y mediciones no afecten la integridad de la imagen. Además, se debe implementar un sistema de renderizado eficiente que garantice que no haya pérdida de calidad en la visualización de las imágenes.  
+  
+  
+# Trade-off:  
+## 1. Identificación de concern:  
+
+Usabilidad del sistema para profesionales médicos.  
+
+Explicación: Los especialistas médicos a la hora de 
+utilizar la aplicación web buscan que esta ofrezca
+una serie de funcionalidades que le ayuden en el análisis
+de las imágenes medicas. Esto mismo guiado por la idea de 
+aumentar los diagnósticos que pueden realizar.
+Es por esto que resulta importantísimo para los
+especialistas el que el sistema posea una interfaz simple 
+de utilizar que les facilite el trabajo y a sus vez asegurando
+que las distintas funcionalidades brindadas por la aplicación web
+cumpla con las expectativas de manipulación y edición
+de los archivos DICOM, evitando así posibles errores a la hora de 
+realizar diagnósticos.  
+  
+Nuestra aplicación brinda al usuario una interfaz intuitiva y
+fácil de utilizar con botones llamativos para un rápido 
+entendimiento del especialista, a su vez permite la visualización
+de los distintos archivos DICOM que se quieran trabajar, herramientas como filtros,
+mediciones y ajustes de imagen sean accesibles y fáciles de usar.
+Un mal diseño puede generar confusión y errores.  
+  
+Por otro lado también buscamos aumentar estas herramientas claves para lo que es 
+el análisis de estas imágenes medicas, con funcionalidades como herramientas de medición
+y vistas ortogonales de las visualizaciones DICOM.  
+  
+Algo importante que se tiene en cuenta para lograr todo esto es el trade-off entre 
+el rendimiento y la exactitud/usabilidad, puesto que para brindar herramientas y funcionalidades
+precisas como lo pueden ser el zoom y los distintos filtros para el análisis de las 
+imágenes medicas, esto requiere un gran procesamiento por lo tanto pasa a llevar también el 
+lado del rendimiento, siendo necesario optimizar ciertas operaciones, por lo cual no se puede asegurar
+la máxima calidad en cuanto a usabilidad dado que también el rendimiento debe ser asegurado, teniendo que
+buscar un equilibrio entre ambos.
+
+Así mismo en la usabilidad entran detalles sobre el implementar herramientas mas complejas de análisis pueda
+llevar a resultar en una interfaz mas difícil de entender para los distintos usuarios de la aplicación.  
