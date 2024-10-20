@@ -39,7 +39,7 @@ de las imágenes medicas. Esto mismo guiado por la idea de
 aumentar los diagnósticos que pueden realizar.
 Es por esto que resulta importantísimo para los
 especialistas el que el sistema posea una interfaz simple 
-de utilizar que les facilite el trabajo y a sus vez asegurando
+de utilizar que les facilite el trabajo y a su vez asegurando
 que las distintas funcionalidades brindadas por la aplicación web
 cumpla con las expectativas de manipulación y edición
 de los archivos DICOM, evitando así posibles errores a la hora de 
