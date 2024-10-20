@@ -22,4 +22,5 @@ Links a entradas:
 * [Justificacion Artefactos Modificados](justificacion-artefactos-modificados):
 * [Proceso descrito por el cliente](proceso-descrito-por-el-cliente):
 * [Tests](Tests):
+* [Concerns y Trade-offs](concers-y-trade-offs):
 
