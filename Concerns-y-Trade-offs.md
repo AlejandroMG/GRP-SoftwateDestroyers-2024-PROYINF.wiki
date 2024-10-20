@@ -2,12 +2,12 @@
   
 ## 1- Modificabilidad:  
 El cliente necesita que la aplicación sea modificable fácilmente para que, en un futuro, pueda agregar nuevas funcionalidades o cambiar la forma en que se visualizan los archivos DICOM ahorrando en costo o tiempo de desarrollo.  
-
+### Explicación e impacto
 Impacto en decisiones de arquitectura:  
 Diseño modular: La aplicación deberá tener sus funciones modularizadas para que sean independientes entre si y los cambios en estas no afecten a todo el código .  
 
 Patrones de diseño: El uso del Patrón Model-View-Controller (MVC) ayudará a mantener una separación entre funcionalidad, interfaz y lógica.  
-
+### Análisis de diseño 
 Diseño actual: En el sistema actual no se usa un patrón de diseño ni se modularizan marcadamente las distintas funciones.  
 
 Cambios a implementar: Debido a lo anterior descrito habrá que implementar estos cambios, asegurándose de que se definan las interfaces correctas según los modelos implementados para reducir la dependencia entre dichos módulos.  
