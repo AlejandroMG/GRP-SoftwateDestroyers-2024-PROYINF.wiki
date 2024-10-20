@@ -11,8 +11,8 @@ Patrones de diseño: El uso del Patrón Model-View-Controller (MVC) ayudará a m
 Diseño actual: En el sistema actual no se usa un patrón de diseño ni se modularizan marcadamente las distintas funciones.  
 
 Cambios a implementar: Debido a lo anterior descrito habrá que implementar estos cambios, asegurándose de que se definan las interfaces correctas según los modelos implementados para reducir la dependencia entre dichos módulos.  
-
-### Modificabilidad vs Estabilidad:
+### Trade-off:
+Modificabilidad vs Estabilidad:
 Diseñar la aplicación para que sea altamente modificable introduce ciertos riesgos en la estabilidad del sistema. Cada cambio que se hace en un módulo puede causar efectos secundarios inesperados como errores en datos o pérdida de estos.
 Esto impacta en que es más difícil asegurar el correcto funcionamiento de la aplicación.  
 Riesgo: el riesgo principal es que se pierda la estabilidad del sistema en general, y se produzcan errores, bugs en el sistema final 
