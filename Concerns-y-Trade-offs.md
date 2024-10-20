@@ -69,5 +69,5 @@ llevar a resultar en una interfaz mas difícil de entender para los distintos us
 
 ## Modificabilidad vs Estabilidad:
 Diseñar la aplicación para que sea altamente modificable introduce ciertos riesgos en la estabilidad del sistema. Cada cambio que se hace en un módulo puede causar efectos secundarios inesperados como errores en datos o pérdida de estos.
-Esto impacta en que es más difícil asegurar el correcto funcionamiento de la aplicación.
+Esto impacta en que es más difícil asegurar el correcto funcionamiento de la aplicación.  
 Riesgo: el riesgo principal es que se pierda la estabilidad del sistema en general, y se produzcan errores, bugs en el sistema final 
