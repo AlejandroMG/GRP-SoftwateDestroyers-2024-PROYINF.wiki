@@ -26,6 +26,7 @@ El diseño permite almacenar correctamente los archivos, pero para poder asegura
   
   
 ## 3- Exactitud y usabilidad:  Precisión y calidad en la visualización y edición de imágenes.  
+### Explicación e impacto
 Los especialistas médicos a la hora de 
 utilizar la aplicación web buscan que esta ofrezca
 una serie de funcionalidades que le ayuden en el análisis
@@ -39,7 +40,7 @@ cumpla con las expectativas de manipulación y edición
 de los archivos DICOM, evitando así posibles errores a la hora de 
 realizar diagnósticos. 
  
-### Analisis de diseño 
+### Análisis de diseño 
  
 Nuestra aplicación brinda al usuario una interfaz intuitiva y
 fácil de utilizar con botones llamativos para un rápido 
