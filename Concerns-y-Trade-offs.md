@@ -34,7 +34,24 @@ que las distintas funcionalidades brindadas por la aplicación web
 cumpla con las expectativas de manipulación y edición
 de los archivos DICOM, evitando así posibles errores a la hora de 
 realizar diagnósticos. 
-  
+ 
+### Analisis de diseño 
+ 
+Nuestra aplicación brinda al usuario una interfaz intuitiva y
+fácil de utilizar con botones llamativos para un rápido 
+entendimiento del especialista, a su vez permite la visualización
+de los distintos archivos DICOM que se quieran trabajar, herramientas como filtros,
+mediciones y ajustes de imagen sean accesibles y fáciles de usar.
+Un mal diseño puede generar confusión y errores. 
+
+### Trade-off
+Algo importante que se tiene en cuenta para lograr todo esto es el trade-off entre 
+el rendimiento y la exactitud/usabilidad, puesto que para brindar herramientas y funcionalidades
+precisas como lo pueden ser el zoom y los distintos filtros para el análisis de las 
+imágenes medicas, esto requiere un gran procesamiento por lo tanto pasa a llevar también el 
+lado del rendimiento, siendo necesario optimizar ciertas operaciones, por lo cual no se puede asegurar
+la máxima calidad en cuanto a usabilidad dado que también el rendimiento debe ser asegurado, teniendo que
+buscar un equilibrio entre ambos.
   
 # Trade-off:  
 ## 1. Identificación de concern:  
