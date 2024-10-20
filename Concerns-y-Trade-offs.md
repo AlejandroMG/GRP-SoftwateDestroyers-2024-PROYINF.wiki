@@ -18,10 +18,11 @@ Esto impacta en que es más difícil asegurar el correcto funcionamiento de la a
 Riesgo: el riesgo principal es que se pierda la estabilidad del sistema en general, y se produzcan errores, bugs en el sistema final 
   
 ## 2- Rendimiento:  
+### Explicación e impacto  
 Dado a que se necesita poder manejar las imágenes medicas de forma remota y no local, los estudios se han guardado dentro de la base de datos, además teniendo en cuenta de que los estudios DICOM tienen un tamaño voluminoso en términos de almacenamiento, esto generaría demoras en la visualización de las imágenes, afectando directamente el rendimiento.  
   
 Decisiones de arquitectura: Para que el usuario pueda visualizar las imágenes medicas, es importante utilizar un gestor de base de datos más complejo como es el caso de MySql, que permite guardar la data en formato binario.  
-  
+### Análisis de diseño:  
 El diseño permite almacenar correctamente los archivos, pero para poder asegurar un mejor rendimiento se debería implementar una limpieza de la base de datos periódica con el fin de mantener un menor tiempo de respuesta ante las consultas.   
   
   
@@ -58,8 +59,6 @@ lado del rendimiento, siendo necesario optimizar ciertas operaciones, por lo cua
 la máxima calidad en cuanto a usabilidad dado que también el rendimiento debe ser asegurado, teniendo que
 buscar un equilibrio entre ambos.
   
-# Trade-off:  
-## 1. Identificación de concern:  
 
 Usabilidad del sistema para profesionales médicos.   
   
