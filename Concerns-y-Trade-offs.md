@@ -11,7 +11,11 @@ Patrones de diseño: El uso del Patrón Model-View-Controller (MVC) ayudará a m
 Diseño actual: En el sistema actual no se usa un patrón de diseño ni se modularizan marcadamente las distintas funciones.  
 
 Cambios a implementar: Debido a lo anterior descrito habrá que implementar estos cambios, asegurándose de que se definan las interfaces correctas según los modelos implementados para reducir la dependencia entre dichos módulos.  
-  
+
+### Modificabilidad vs Estabilidad:
+Diseñar la aplicación para que sea altamente modificable introduce ciertos riesgos en la estabilidad del sistema. Cada cambio que se hace en un módulo puede causar efectos secundarios inesperados como errores en datos o pérdida de estos.
+Esto impacta en que es más difícil asegurar el correcto funcionamiento de la aplicación.  
+Riesgo: el riesgo principal es que se pierda la estabilidad del sistema en general, y se produzcan errores, bugs en el sistema final 
   
 ## 2- Rendimiento:  
 Dado a que se necesita poder manejar las imágenes medicas de forma remota y no local, los estudios se han guardado dentro de la base de datos, además teniendo en cuenta de que los estudios DICOM tienen un tamaño voluminoso en términos de almacenamiento, esto generaría demoras en la visualización de las imágenes, afectando directamente el rendimiento.  
@@ -80,7 +84,3 @@ buscar un equilibrio entre ambos.
 Así mismo en la usabilidad entran detalles sobre el implementar herramientas mas complejas de análisis pueda
 llevar a resultar en una interfaz mas difícil de entender para los distintos usuarios de la aplicación. 
 
-## Modificabilidad vs Estabilidad:
-Diseñar la aplicación para que sea altamente modificable introduce ciertos riesgos en la estabilidad del sistema. Cada cambio que se hace en un módulo puede causar efectos secundarios inesperados como errores en datos o pérdida de estos.
-Esto impacta en que es más difícil asegurar el correcto funcionamiento de la aplicación.  
-Riesgo: el riesgo principal es que se pierda la estabilidad del sistema en general, y se produzcan errores, bugs en el sistema final 
