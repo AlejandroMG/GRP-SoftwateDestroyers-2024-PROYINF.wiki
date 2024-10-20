@@ -25,7 +25,9 @@ Decisiones de arquitectura: Para que el usuario pueda visualizar las imágenes m
 ### Análisis de diseño:  
 El diseño permite almacenar correctamente los archivos, pero para poder asegurar un mejor rendimiento se debería implementar una limpieza de la base de datos periódica con el fin de mantener un menor tiempo de respuesta ante las consultas.   
   
-  
+### Trade-off  
+Analizando la modificabilidad v/s el rendimiento, una arquitectura demasiado modular hace que sea muy fácil añadir nuevas funcionalidades al sistema, pero por otro lado una mayor cantidad de capas y dependencias puede afectar de forma directa al rendimiento. El mayor costo es que al momento de subdividir en muchas capas, estas se deben comunicar entre si. Si modularizamos demasiado se hace más difícil de agregar nuevas funcionalidades, mientras que si no, se hace un programa mucho mas difícil de extender. La solución seria buscar un equilibrio entre ambos, intentando modularizar en microservicios más críticos y apostando por un mayor rendimiento.  
+
 ## 3- Exactitud y usabilidad:  Precisión y calidad en la visualización y edición de imágenes.  
 ### Explicación e impacto
 Los especialistas médicos a la hora de 
