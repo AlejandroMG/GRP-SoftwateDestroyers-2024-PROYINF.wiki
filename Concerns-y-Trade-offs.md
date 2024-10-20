@@ -58,29 +58,5 @@ imágenes medicas, esto requiere un gran procesamiento por lo tanto pasa a lleva
 lado del rendimiento, siendo necesario optimizar ciertas operaciones, por lo cual no se puede asegurar
 la máxima calidad en cuanto a usabilidad dado que también el rendimiento debe ser asegurado, teniendo que
 buscar un equilibrio entre ambos.
-  
 
-Usabilidad del sistema para profesionales médicos.   
-  
-Nuestra aplicación brinda al usuario una interfaz intuitiva y
-fácil de utilizar con botones llamativos para un rápido 
-entendimiento del especialista, a su vez permite la visualización
-de los distintos archivos DICOM que se quieran trabajar, herramientas como filtros,
-mediciones y ajustes de imagen sean accesibles y fáciles de usar.
-Un mal diseño puede generar confusión y errores.  
-  
-Por otro lado también buscamos aumentar estas herramientas claves para lo que es 
-el análisis de estas imágenes medicas, con funcionalidades como herramientas de medición
-y vistas ortogonales de las visualizaciones DICOM.  
-  
-Algo importante que se tiene en cuenta para lograr todo esto es el trade-off entre 
-el rendimiento y la exactitud/usabilidad, puesto que para brindar herramientas y funcionalidades
-precisas como lo pueden ser el zoom y los distintos filtros para el análisis de las 
-imágenes medicas, esto requiere un gran procesamiento por lo tanto pasa a llevar también el 
-lado del rendimiento, siendo necesario optimizar ciertas operaciones, por lo cual no se puede asegurar
-la máxima calidad en cuanto a usabilidad dado que también el rendimiento debe ser asegurado, teniendo que
-buscar un equilibrio entre ambos.
-
-Así mismo en la usabilidad entran detalles sobre el implementar herramientas mas complejas de análisis pueda
-llevar a resultar en una interfaz mas difícil de entender para los distintos usuarios de la aplicación. 
 
