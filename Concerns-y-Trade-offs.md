@@ -22,17 +22,7 @@ El diseño permite almacenar correctamente los archivos, pero para poder asegura
   
   
 ## 3- Exactitud y usabilidad:  Precisión y calidad en la visualización y edición de imágenes.  
-Impacto en atributos de calidad: Los radiólogos dependen de la calidad visual de las imágenes DICOM para hacer diagnósticos precisos, lo que significa que la precisión en la visualización y la correcta aplicación de los filtros es crítica.  
-  
-Decisiones de arquitectura: La selección de bibliotecas para procesar las imágenes (como Pydicom o PIL en Python) debe ser cuidadosa, asegurando que las operaciones como filtros, zoom y mediciones no afecten la integridad de la imagen. Además, se debe implementar un sistema de renderizado eficiente que garantice que no haya pérdida de calidad en la visualización de las imágenes.  
-  
-  
-# Trade-off:  
-## 1. Identificación de concern:  
-
-Usabilidad del sistema para profesionales médicos.  
-
-Explicación: Los especialistas médicos a la hora de 
+Los especialistas médicos a la hora de 
 utilizar la aplicación web buscan que esta ofrezca
 una serie de funcionalidades que le ayuden en el análisis
 de las imágenes medicas. Esto mismo guiado por la idea de 
@@ -43,7 +33,13 @@ de utilizar que les facilite el trabajo y a su vez asegurando
 que las distintas funcionalidades brindadas por la aplicación web
 cumpla con las expectativas de manipulación y edición
 de los archivos DICOM, evitando así posibles errores a la hora de 
-realizar diagnósticos.  
+realizar diagnósticos. 
+  
+  
+# Trade-off:  
+## 1. Identificación de concern:  
+
+Usabilidad del sistema para profesionales médicos.   
   
 Nuestra aplicación brinda al usuario una interfaz intuitiva y
 fácil de utilizar con botones llamativos para un rápido 
