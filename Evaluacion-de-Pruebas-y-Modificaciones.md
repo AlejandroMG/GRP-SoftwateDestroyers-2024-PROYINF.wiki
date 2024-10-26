@@ -5,7 +5,7 @@ Las pruebas estuvieron bien dirigidas en la comprobación de errores como de fun
 ### Pruebas de obtención de metadata:  
 La prueba de obtención de metadata, fueron útiles para detectar posibles accesos inválidos a valores de un archivo. Este tipo de pruebas también de forma indirecta, resultó de utilidad para detectar archivos DICOM con ciertos problemas o con ciertas cabeceras sin valor, como se nos dio un caso de utilizar un archivo DICOM el cual no tiene un atributo de de id definido. Aún así puede ser mejorada, pues al existir un montón de cabeceras, resulta lento el saber cada resultado correcto de cada archivo DICOM, por lo cual este tipo de prueba queda restringida solo a ciertos parámetros.  
   
-# Modifcaciones:  
+# Modificaciones:  
 ### Herramientas para edición de Imágenes médicas  
 Implementamos y separamos las herramientas de edición propuestas en las  HU-600, HU-700, en módulos independientes (un módulo para contraste, otro para negativo, brillo, escala de grises, etc.).
 ### Rationale: 
