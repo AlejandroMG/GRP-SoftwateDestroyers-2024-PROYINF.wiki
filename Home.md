@@ -23,4 +23,5 @@ Links a entradas:
 * [Proceso descrito por el cliente](proceso-descrito-por-el-cliente):
 * [Tests](Tests):
 * [Concerns y Trade-offs](concerns-y-trade-offs):
+* [Evaluacion de Pruebas y Modificaciones](evaluacion-de-pruebas-y-modificaciones):  
 
