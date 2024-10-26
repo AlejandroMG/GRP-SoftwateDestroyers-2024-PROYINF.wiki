@@ -7,6 +7,6 @@ La prueba de obtención de metadata, fueron útiles para detectar posibles acces
   
 # Modificaciones:  
 ### Herramientas para edición de Imágenes médicas  
-Implementamos y separamos las herramientas de edición propuestas en las  HU-600, HU-700, en módulos independientes (un módulo para contraste, otro para negativo, brillo, escala de grises, etc.).
+Implementamos y separamos las herramientas de edición propuestas en la HU-600, en módulos independientes (un módulo para contraste, otro para negativo, brillo, escala de grises, etc.).
 ### Rationale: 
 Al modularizar las herramientas de edición de imagen, se hará mas fácil implementar futuras funcionalidades o mejoras en estas herramientas, sin escalar el sistema completo.  
