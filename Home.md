@@ -24,4 +24,4 @@ Links a entradas:
 * [Tests](Tests):
 * [Concerns y Trade-offs](concerns-y-trade-offs):
 * [Evaluacion de Pruebas y Modificaciones](evaluacion-de-pruebas-y-modificaciones):  
-
+* [Recomendaciones de Inspeccion](recomendaciones-de-inspeccion):  
