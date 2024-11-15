@@ -25,3 +25,4 @@ Links a entradas:
 * [Concerns y Trade-offs](concerns-y-trade-offs):
 * [Evaluacion de Pruebas y Modificaciones](evaluacion-de-pruebas-y-modificaciones):  
 * [Recomendaciones de Inspeccion](recomendaciones-de-inspeccion):  
+* [Pruebas de Carga](pruebas-de-carga):  
