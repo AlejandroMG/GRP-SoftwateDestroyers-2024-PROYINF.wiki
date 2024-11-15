@@ -1,6 +1,6 @@
 # Plan de Pruebas
 Consiste en una prueba de sobrecarga mediante el uso de Apache JMeter, donde se simuló una subida repentina de usuarios generando solicitudes http, en un corto período de tiempo.
-* Se simularon _Http requests_ de múltiples usuarios accediendo al endpoint _visualizar imagen dicom_, consto de la creación y uso de 1000 hilos en 6 segundos.
+* Se simularon _Http requests_ de múltiples usuarios accediendo al endpoint _visualizar imagen dicom_, constó de la creación y uso de 1000 hilos en 6 segundos.
 
 * Se definió el límite de respuesta para una petición esperado de 1 segundo en el tiempo promedio de respuesta de la API.
 Simulación de Carga:
