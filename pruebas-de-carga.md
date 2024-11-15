@@ -1,5 +1,5 @@
 # Plan de Pruebas
-* Con el uso de Apache Jmeter, se simuló Http requests de múltiples usuarios accediendo al endpoint _visualizar imagen dicom_, consto de la creación y uso de 1000 hilos en 6 segundos.
+* Con el uso de Apache Jmeter, se simularon _Http requests_ de múltiples usuarios accediendo al endpoint _visualizar imagen dicom_, consto de la creación y uso de 1000 hilos en 6 segundos.
 
 * Se definió el límite de respuesta para una petición esperado de 1 segundo en el tiempo promedio de respuesta de la API.
 Simulación de Carga:
