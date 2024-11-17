@@ -36,4 +36,8 @@ Es una funcionalidad con gran impacto en la aplicación, la complejidad es consi
 
 ##  <HU-800: Visualizar un volumen en las 3 direcciones ortogonales> puntuación 4:  
 
-Tiene un gran impacto en la aplicación, si no se lograra implementar, el proyecto no estaría abarcando nuestros objetivos, se elije esta puntuación ya que el dominio de esta funcionalidad es bastante desconocido para nosotros, lo cual llevará bastante tiempo implementar.  
+Tiene un gran impacto en la aplicación, si no se lograra implementar, el proyecto no estaría abarcando nuestros objetivos, se elije esta puntuación ya que el dominio de esta funcionalidad es bastante desconocido para nosotros, lo cual llevará bastante tiempo implementar.
+
+
+# Nueva Estimación
+Para el último hito, evaluando el trabajo y esfuerzo empleado en cada HU, coincidimos en que nuestra escala de story point fue acertada a la hora de definir la prioridad de cada HU en base a su dificultad e importancia en el proyecto. por lo que decidimos mantenerla sin mayores revisiones. Sin embargo, a medida que avanzamos en el proyecto, hemos revaluado la prioridad de algunas historias de usuario. En particular, la HU 700 ha demostrado ser más compleja y crítica de lo inicialmente estimado, por lo que hemos aumentado su prioridad. Esta decisión se basa en el trabajo realizado y en el impacto que esta funcionalidad tiene en el conjunto del proyecto. Si bien la HU 800 también es importante, su prioridad se mantiene, ya que su impacto es más específico y no afecta de manera tan directa al desempeño general.
