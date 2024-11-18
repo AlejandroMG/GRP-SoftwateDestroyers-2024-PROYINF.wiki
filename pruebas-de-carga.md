@@ -1,10 +1,16 @@
 # Plan de Pruebas
+## Prueba Ejecutada
 Consiste en una prueba de sobrecarga mediante el uso de Apache JMeter, donde se simuló una subida repentina de usuarios generando solicitudes http, en un corto período de tiempo.
 * Se simularon _Http requests_ de múltiples usuarios accediendo al endpoint _visualizar imagen dicom_, constó de la creación y uso de 1000 hilos en 6 segundos.
 
 * Se definió el límite de respuesta para una petición esperado de 1 segundo en el tiempo promedio de respuesta de la API.
 Simulación de Carga:
 
+## Pruebas no ejecutadas:
+Prueba de Consulta Masiva a la Base de Datos
+Busca determinar la rapidez del sistema para responder a múltiples consultas a la base de datos.
+
+Se usará la misma cantidad de hilos y tiempo de la prueba ejecutada para medir el tiempo de respuesta de la bd más el sistema. Luego se ajustará para evaluar el límite donde el tiempo de respuesta disminuye a partir de un tiempo establecido.
 
 # Resultados y Análisis de resultados
 ## Gráfico 1: Resumen de rendimiento.
