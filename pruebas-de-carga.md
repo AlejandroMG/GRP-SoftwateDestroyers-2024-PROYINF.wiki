@@ -7,10 +7,15 @@ Consiste en una prueba de sobrecarga mediante el uso de Apache JMeter, donde se 
 Simulación de Carga:
 
 ## Pruebas no ejecutadas:
-Prueba de Consulta Masiva a la Base de Datos
+### Prueba de Consulta Masiva a la Base de Datos.  
 Busca determinar la rapidez del sistema para responder a múltiples consultas a la base de datos.
 
-Se usará la misma cantidad de hilos y tiempo de la prueba ejecutada para medir el tiempo de respuesta de la bd más el sistema. Luego se ajustará para evaluar el límite donde el tiempo de respuesta disminuye a partir de un tiempo establecido.
+Se usará la misma cantidad de hilos y tiempo de la prueba ejecutada para medir el tiempo de respuesta de la bd más el sistema. Luego se ajustará para evaluar el límite donde el tiempo de respuesta disminuye a partir de un tiempo establecido.  
+
+### Prueba de Subida Masiva de Archivos DICOM
+Buscará determinar si el sistema es capaz de manejar múltiples solicitudes de subida de archivos DICOM de manera concurrente bajo un tiempo determinado.
+
+Se usará la misma cantidad de hilos y tiempo de la prueba ejecutada para medir el tiempo respuesta al subir los archivos dcm.
 
 # Resultados y Análisis de resultados
 ## Gráfico 1: Resumen de rendimiento.
